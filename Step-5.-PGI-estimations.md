@@ -40,7 +40,7 @@ All paths in the code are written relative to a single base directory, which the
 
 This step formats the GWAS summary statistics for PRS-CSx input (columns: `SNP A1 A2 BETA P`) and converts the HapMap3 SNP reference file into `.bim` format for use as the list of SNPs on which to calculate posteriors.
 
-> **Output:** `EUR_EXTERNALIZING_2_GWAS_05192025.txt`, `AFR_EXTERNALIZING_2_GWAS_05192025.txt`, `snpinfo_mult_1kg_hm3.bim`
+> **Outputs:** `EUR_EXTERNALIZING_2_GWAS_05192025.txt`, `AFR_EXTERNALIZING_2_GWAS_05192025.txt`, `snpinfo_mult_1kg_hm3.bim`
 
 ```r
 library(dplyr)
