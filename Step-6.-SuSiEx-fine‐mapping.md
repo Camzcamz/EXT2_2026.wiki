@@ -170,7 +170,7 @@ $PLINK/plink \
 
 ## Step 2 — Format Meta-Analysis Summary Statistics for SuSiEx
 
-The meta-GWAS input file (`EXT_AFR_EUR_METAANALYSIS.TBL.gz`) was prepared by meta-analyzing the ancestry-specific GWAS using [METAL](https://genome.sph.umich.edu/wiki/METAL_Documentation) with a sample-weighted approach, then subsetting to SNPs present in both the METAL output and the AFR or EUR 1KG reference panels. We provide an example script for conducting a cross-ancestry METAL meta-analysis with a sample-weighting approach in [wiki Step 8 - Replication](https://github.com/Camzcamz/externalizing_2026/wiki/Step-8.-Replication#step-1--metal-cross-ancestry-meta-analysis).
+The meta-GWAS input file (`EXT_AFR_EUR_METAANALYSIS.TBL.gz`) was prepared by meta-analyzing the ancestry-specific GWAS using [METAL](https://genome.sph.umich.edu/wiki/METAL_Documentation) with a sample-weighted approach, then subsetting to SNPs present in both the METAL output and the AFR or EUR 1KG reference panels. We provide an example script for conducting a cross-ancestry METAL meta-analysis with a sample-weighting approach in [wiki Step 8 - Replication](https://github.com/Camzcamz/EXT2_2026/wiki/Step-8.-Replication#step-1--metal-cross-ancestry-meta-analysis).
 
 Step 2 prepares the cross-ancestry meta-GWAS summary statistics for use in LD clumping (Step 3). It gets the CHR and BP for each SNP in METAL output using the AFR or EUR 1KG reference panels. The 1KG reference SNP lists (`1KG_AFR_AF_maf005_rsid.txt.gz`, `1KG_EUR_AF_maf005_rsid.txt.gz`) are tab-separated files with columns `SNP CHR BP`, derived from the 1KG EUR and AFR superpopulations filtered on MAF ≥ 0.005.
 
