@@ -90,7 +90,7 @@ Estimate the genetic variance-covariance matrix **S** and its sampling covarianc
 
 `sample.prev` and `population.prev` convert the observed-scale **S** matrix to the liability scale for case/control traits. These values were set to `NA` for continuous traits. For additional details on how to calculate N and the prevalences to provide, refer to the [Genomic SEM wiki](https://github.com/GenomicSEM/GenomicSEM/wiki).
 
-AFR LD scores were calculated in-house from the 1KG AFR reference panel (`ref/1KG.ldscore.AFR`) with the [`create_AFR_ld_scores.sh`](https://github.com/Camzcamz/externalizing_2026/blob/main/GSEM/create_AFR_ld_scores.sh) script.
+AFR LD scores were calculated in-house from the 1KG AFR reference panel (`ref/1KG.ldscore.AFR`) with the [`create_AFR_ld_scores.sh`](https://github.com/Camzcamz/EXT2_2026/blob/main/GSEM/create_AFR_ld_scores.sh) script.
 
 > **Output:** LDSC object saved to `LDSCoutput_AFR.rds`
 
