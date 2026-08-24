@@ -15,7 +15,7 @@ This page runs **Genomic Structural Equation Modeling (Genomic SEM)** on 3 exter
 
 ## Overview
 This code assumes the following directory structure:
-- `ref/` — contains all reference files - The `snpinfo_1kg_hm3` file was obtained from the `ldblk_1kg_afr.tar.gz` folder downloaded from the [PRScsx ReadMe](https://github.com/getian107/PRScsx?tab=readme-ov-file). LD scores and other reference files were calculated in-house using the 1KG AFR reference panel and formatted for Genomic SEM with the [`create_AFR_ld_scores.sh`](https://github.com/Camzcamz/externalizing_2026/blob/main/GSEM/create_AFR_ld_scores.sh) script.
+- `ref/` — contains all reference files - The `snpinfo_1kg_hm3` file was obtained from the `ldblk_1kg_afr.tar.gz` folder downloaded from the [PRScsx ReadMe](https://github.com/getian107/PRScsx?tab=readme-ov-file). LD scores and other reference files were calculated in-house using the 1KG AFR reference panel and formatted for Genomic SEM with the [`create_AFR_ld_scores.sh`](https://github.com/Camzcamz/EXT2_2026/blob/main/GSEM/create_AFR_ld_scores.sh) script.
 - `data/` — contains all raw GWAS summary statistics
 - `munge/` — output directory for munged summary statistics
 - `ldsc_object/` — output directory for LD Score Regression results
